@@ -23,8 +23,8 @@ cosmic-launch = { git = "https://github.com/pop-os/libcosmic", features = [
     "tokio",
 ] }
 cosmic-services = { path = "../cosmic-services" }
-gpui = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "97b6cb80474768c4e098fa411044273af9f16a40" }
-gpui_platform = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "97b6cb80474768c4e098fa411044273af9f16a40", features = [
+gpui = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "9e6edc85580d2283d5ae7ed4c9aabef983fc7bc3" }
+gpui_platform = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "9e6edc85580d2283d5ae7ed4c9aabef983fc7bc3", features = [
     "font-kit",
     "wayland",
 ] }
@@ -56,7 +56,7 @@ git = "https://github.com/pop-os/cosmic-settings-daemon"
 features = ["codec"]
 
 [dev-dependencies]
-gpui = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "97b6cb80474768c4e098fa411044273af9f16a40", features = ["test-support"] }
+gpui = { git = "https://github.com/DM-CA-AI-Agent/gpui", rev = "9e6edc85580d2283d5ae7ed4c9aabef983fc7bc3", features = ["test-support"] }
 
 [workspace]
 
