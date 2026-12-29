@@ -40,3 +40,5 @@ confirm-body =
         [enter-bios] restart into BIOS
         *[other] apply the selected action
     } automatically in { $countdown } seconds.
+show-password = Show
+hide-password = Hide

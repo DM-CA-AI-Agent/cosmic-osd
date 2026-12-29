@@ -129,15 +129,9 @@ impl Model {
             audio_client::Event::Node(node_id, node) => {
                 let node_id = NodeId(node_id);
                 if node.is_sink {
-                    self.sinks
-                        .nodes
-                        .entry(node_id)
-                        .or_insert_with(Node::default);
+                    self.sinks.nodes.entry(node_id).or_default();
                 } else {
-                    self.sources
-                        .nodes
-                        .entry(node_id)
-                        .or_insert_with(Node::default);
+                    self.sources.nodes.entry(node_id).or_default();
                 }
             }
 
